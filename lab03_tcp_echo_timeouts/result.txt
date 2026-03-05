@@ -1,0 +1,9 @@
+===терминал сервера===
+server is listening on 9090
+new client ('127.0.0.1', 36524)
+received hi, i'm doing task 3
+client left
+no client, listening again
+===терминал клиента===
+message (exit to quit): hi, i'm doing task 3
+echo hi, i'm doing task 3
